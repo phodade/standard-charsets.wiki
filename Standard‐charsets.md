@@ -1,5 +1,5 @@
 # Standard-charsets
-*In the context of APIs, particularly in Java programming, "StandardCharsets" refers to a class that provides constants for various standard character sets. 
+* In the context of APIs, particularly in Java programming, "StandardCharsets" refers to a class that provides constants for various standard character sets. 
 
 * Character encoding is the process of translating characters into bytes according to some encoding scheme. 
 * StandardCharsets class provides constants for commonly used character encodings such as UTF-8, ISO-8859-1, US-ASCII, UTF-16, etc.
@@ -43,4 +43,4 @@ It includes control characters such as newline, carriage return, and tab, along 
 US-ASCII is a subset of many other character encodings, including UTF-8 and ISO-8859-1.
 
 
-These standard character encodings provided by StandardCharsets are commonly used in Java applications for encoding and decoding text data, reading and writing files, and handling character input and output streams. They ensure interoperability and compatibility when working with text data across different systems and platforms.
+              These standard character encodings provided by StandardCharsets are commonly used in Java applications for encoding and decoding text data, reading and writing files, and handling character input and output streams. They ensure interoperability and compatibility when working with text data across different systems and platforms.
